@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cybersecurity Engineer Roadmap, 2026 to 2029</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef2f6;--card:#ffffff;--ink:#14233a;--muted:#55657d;--line:#cbd5e1;
+  --accent:#0b6e8a;--accent-soft:#d6ebf1;--mark:#c2410c;--ok:#15803d;
+  color-scheme:light;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1726;--card:#16223a;--ink:#e6edf7;--muted:#9fb0c8;--line:#2c3b58;
+    --accent:#5cc3dd;--accent-soft:#17344a;--mark:#fb923c;--ok:#4ade80;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1726;--card:#16223a;--ink:#e6edf7;--muted:#9fb0c8;--line:#2c3b58;
+  --accent:#5cc3dd;--accent-soft:#17344a;--mark:#fb923c;--ok:#4ade80;color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;line-height:1.15;margin:0}
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 72px}
+header h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:800;letter-spacing:-.02em}
+header p{color:var(--muted);max-width:60ch;margin:14px 0 0}
+.progress{margin:28px 0 8px;display:flex;align-items:center;gap:14px}
+.bar{flex:1;height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.progress b{font-variant-numeric:tabular-nums;min-width:4.5em;text-align:right}
+.hint{font-size:.85rem;color:var(--muted);margin:0 0 28px}
+.track{position:relative;margin:0;padding:0;list-style:none}
+.track::before{content:"";position:absolute;left:19px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.phase{position:relative;padding-left:56px;margin-bottom:18px}
+.dot{position:absolute;left:0;top:14px;width:40px;height:40px;border-radius:50%;background:var(--accent);color:var(--bg);
+  display:grid;place-items:center;font:800 1rem "Bricolage Grotesque",sans-serif}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px}
+summary{cursor:pointer;list-style:none;padding:16px 18px;display:block}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+summary h2{font-size:1.25rem;font-weight:700}
+.when{display:block;color:var(--accent);font-weight:600;font-size:.9rem;margin-top:2px}
+.goal{color:var(--muted);font-size:.93rem;display:block;margin-top:4px}
+.mini{height:4px;border-radius:9px;background:var(--line);margin-top:10px;overflow:hidden}
+.mini i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+.body{padding:2px 18px 18px;border-top:1px solid var(--line)}
+.body h3{font-size:.95rem;margin:16px 0 6px;color:var(--muted);font-weight:700}
+.todo{list-style:none;margin:0;padding:0}
+.todo li{margin:0}
+.todo label{display:flex;gap:10px;align-items:flex-start;padding:5px 0;cursor:pointer}
+.todo input{margin-top:.38em;width:18px;height:18px;accent-color:var(--accent);flex:none}
+.todo input:checked+span{color:var(--muted);text-decoration:line-through}
+.check{margin:14px 0 0;padding:10px 12px;border-left:4px solid var(--mark);background:var(--accent-soft);border-radius:0 8px 8px 0;font-size:.93rem}
+section.block{margin-top:44px}
+section.block>h2{font-size:1.6rem;font-weight:800;margin-bottom:14px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-family:"Bricolage Grotesque",sans-serif;background:var(--accent-soft)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card h3{font-size:1.02rem;margin-bottom:4px}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+ol.certs{margin:0;padding-left:1.3em}
+ol.certs li{padding:3px 0}
+.rules{margin:0;padding:0;list-style:none}
+.rules li{padding:9px 0;border-bottom:1px solid var(--line)}
+.rules b{font-family:"Bricolage Grotesque",sans-serif}
+.actions{margin-top:28px;display:flex;gap:10px;flex-wrap:wrap}
+button{font:600 .9rem "IBM Plex Sans",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 14px;cursor:pointer}
+footer{margin-top:40px;color:var(--muted);font-size:.85rem}
+@media (prefers-reduced-motion:reduce){.bar i,.mini i{transition:none}}
+@media print{.actions,.hint{display:none}details{border:0}details>.body{display:block}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Cybersecurity Engineer Roadmap</h1>
+  <p>From today (late 2026) to graduation in 2029. A security engineer builds and maintains defenses: secure systems, pipelines, detection and cloud controls. That takes security knowledge plus solid engineering skills.</p>
+</header>
+
+<div class="progress" aria-live="polite"><div class="bar"><i id="total"></i></div><b id="pct">0%</b></div>
+<p class="hint">Tick items as you finish them. Progress is saved in this browser only. Each phase now lists its courses and certifications. Prices, exam names and availability change, so check each official site before you commit.</p>
+
+<ol class="track" id="track"></ol>
+
+<section class="block">
+  <h2>Choose one track (Phase 3)</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Track</th><th>Focus</th><th>Certs</th></tr></thead>
+    <tbody>
+      <tr><td><b>Application Security</b></td><td>Code review, threat modeling, secure SDLC</td><td>BSCP, then OSWE or eWPT</td></tr>
+      <tr><td><b>Cloud Security</b></td><td>Cloud architecture, IAM, posture management</td><td>AWS Security Specialty or AZ-500</td></tr>
+      <tr><td><b>Detection and Response</b></td><td>SIEM, threat hunting, IR automation</td><td>BTL1, CySA+, HTB CDSA</td></tr>
+      <tr><td><b>Offensive / Red team</b></td><td>Pentesting, Active Directory attacks</td><td>PNPT, CPTS, then OSCP</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="block">
+  <h2>Portfolio projects worth building</h2>
+  <div class="grid">
+    <div class="card"><h3>Home lab</h3><p>Virtual network with a SIEM (Wazuh or Elastic), vulnerable machines, and attack simulations with detections you wrote.</p></div>
+    <div class="card"><h3>DevSecOps pipeline</h3><p>A sample app with automated SAST, dependency, secrets and container scanning.</p></div>
+    <div class="card"><h3>Cloud security project</h3><p>Deploy infrastructure with Terraform, then find and fix misconfigurations.</p></div>
+    <div class="card"><h3>Security tool</h3><p>A log analyzer, a recon automation tool, or an AI-based anomaly detector.</p></div>
+    <div class="card"><h3>Public writeups and teaching</h3><p>Arabic cybersecurity content is scarce, and your teaching experience gives you an edge.</p></div>
+  </div>
+</section>
+
+<section class="block">
+  <h2>Certification path</h2>
+  <ol class="certs">
+    <li>ISC2 CC or Security+</li>
+    <li>eJPT</li>
+    <li>Cloud fundamentals (AWS Cloud Practitioner or AZ-900, plus SC-900)</li>
+    <li>Your track’s cert (BSCP, BTL1, or AWS Security Specialty)</li>
+    <li>A hands-on advanced cert (PNPT, CPTS, or OSCP) after graduation</li>
+  </ol>
+  <p class="hint" style="margin-top:10px">Verify current prices, exam formats and student discounts on each official site.</p>
+</section>
+
+<section class="block">
+  <h2>Core skill checklist</h2>
+  <div class="grid">
+    <div class="card"><h3>Technical</h3><p>Networking, Linux and Windows, Python and bash, web security, one cloud provider in depth, IaC, containers, SIEM and detection, IAM, cryptography, threat modeling, incident response.</p></div>
+    <div class="card"><h3>Professional</h3><p>Clear technical writing, explaining risk to non-technical people, ethical and legal discipline (only test what you’re authorized to), continuous learning.</p></div>
+  </div>
+</section>
+
+<section class="block">
+  <h2>Rules to keep</h2>
+  <ul class="rules">
+    <li><b>Consistency beats intensity.</b> An hour a day beats a weekend binge.</li>
+    <li><b>Document everything.</b> Your public record of work is your best CV.</li>
+    <li><b>Depth over breadth.</b> Know one track well rather than ten tools shallowly.</li>
+    <li><b>Stay legal.</b> Use only authorized platforms and official bug bounty programs.</li>
+    <li><b>Don’t collect certs for their own sake.</b> Back each one with real practice.</li>
+  </ul>
+</section>
+
+<div class="actions">
+  <button id="expand" type="button">Expand all phases</button>
+  <button id="reset" type="button">Reset progress</button>
+</div>
+<footer>Timings are a guide. Adjust them to your semester schedule and keep the order.</footer>
+</div>
+
+<script>
+var PHASES=[
+{n:0,t:"Foundations",w:"Dec 2026 to Mar 2027",g:"Stop being a beginner at the basics.",
+ s:[["Skills",["Networking: OSI/TCP-IP, DNS, HTTP/HTTPS, TLS, firewalls, NAT, VPNs, plus Wireshark practice","Linux: terminal, permissions, processes, systemd, bash scripting","Python: automation, API calls, log parsing, small tools","Git and GitHub for everything that follows","Security basics: CIA triad, authn vs authz, hashing, symmetric and asymmetric crypto, PKI, OWASP Top 10","TryHackMe: Pre-Security, then Jr Penetration Tester"]]],
+ c:"You can explain what happens when you type a URL, write a Python script that parses logs, and work comfortably in Linux."},
+{n:1,t:"Core security skills",w:"Apr to Dec 2027",g:"Understand attacks and defenses.",
+ s:[["Skills",["Web security: PortSwigger Academy (SQLi, XSS, CSRF, auth, access control, SSRF)","Offensive basics: recon, Nmap, Metasploit, Burp Suite, privilege escalation","Defensive basics: log analysis, SIEM concepts, MITRE ATT&CK, incident response lifecycle","Windows and Active Directory basics","Practice: HTB Easy machines, TryHackMe paths, beginner CTFs","Write up every lab and publish it on GitHub or a blog"]],["Certs",["Security+ (or ISC2 CC first)","eJPT"]]],
+ c:"About 15 writeups, one or two certs, and a few CTFs played."},
+{n:2,t:"Engineering skills",w:"Jan to Aug 2028",g:"Become an engineer, not just an analyst.",
+ s:[["Skills",["Cloud: pick AWS or Azure; IAM, networking, logging, storage security","Containers: Docker, then Kubernetes security basics","Infrastructure as Code: Terraform, plus IaC misconfiguration scanning","CI/CD and DevSecOps: GitHub Actions or GitLab CI with Semgrep, dependency, secret and container scanning","Secure coding and code review in Python and JavaScript","Detection engineering: Sigma rules, Splunk or Elastic, alerts mapped to MITRE ATT&CK","Automation: Python that connects tools and enriches alerts","Apply AI/ML to security, such as log anomaly detection or phishing classification"]],["Certs",["AWS Cloud Practitioner or AZ-900","SC-900"]]],
+ c:"You can build a pipeline that automatically scans code and infrastructure and reports findings."},
+{n:3,t:"Specialize and prove it",w:"Sep 2028 to Mar 2029",g:"Pick one track and show the work.",
+ s:[["Do",["Choose one track (see the table below) and go deep","Build 2 or 3 substantial capstone projects","Complete at least one security or IT internship","Make your graduation project security-related","Join local security groups, write or teach, contribute to open-source tools","Earn your track’s cert (BSCP, BTL1, or AWS Security Specialty)"]]],
+ c:"A clear specialty, a visible portfolio, and real experience from an internship or project."},
+{n:4,t:"Job hunt",w:"Jan to Jun 2029",g:"Start applying six months before graduation.",
+ s:[["Do",["Target titles: Junior Security Engineer, Security Analyst, DevSecOps Engineer, SOC Analyst, AppSec Engineer, Cloud Security Associate","Prepare an English CV, a LinkedIn profile with your writeups, and a documented GitHub","Practice interviews: fundamentals, scenario questions, live technical tasks","Look at remote and Gulf or Europe roles, where strong English matters","Fallback: a developer or IT role, then pivot after 1 to 2 years"]]],
+ c:"Applications out before graduation, with a portfolio recruiters can open in one click."}
+];
+var EXTRA={
+0:[["Courses and learning resources",["TryHackMe: Pre-Security path, Introduction to Cyber Security, Linux Fundamentals 1 to 3, Network Fundamentals","Harvard CS50’s Introduction to Cybersecurity (free to audit)","Google Cybersecurity Professional Certificate (Coursera)","Jeremy’s IT Lab CCNA playlist (YouTube, free) for networking","Professor Messer’s Network+ and Security+ videos (YouTube, free)","OverTheWire Bandit wargame for Linux (free)","Python: Automate the Boring Stuff with Python, or Harvard CS50P (free to audit)","Pro Git book and GitHub Skills for Git","Khan Academy Cryptography, and MDN’s HTTP documentation for web basics"]],["Certifications",["ISC2 Certified in Cybersecurity (CC)","CompTIA Network+ (optional, if networking feels weak)","Cisco CCNA (optional, study the material first)","CompTIA Linux+ (optional)","TryHackMe Pre-Security completion certificate"]]],
+1:[["Courses and learning resources",["PortSwigger Web Security Academy, all learning paths (free)","TryHackMe: Jr Penetration Tester, Web Fundamentals, SOC Level 1, Windows and Active Directory rooms","Hack The Box: Starting Point, then HTB Academy beginner modules and Easy machines","TCM Security: Practical Ethical Hacking, Windows and Linux Privilege Escalation courses","INE Penetration Testing Student learning path (for eJPT)","Professor Messer’s Security+ course (YouTube, free)","OverTheWire Natas for web basics (free)","picoCTF and CTFtime events for practice (free)","MITRE ATT&CK Defender training (MAD) and Splunk free training for the defensive side","Blue Team Labs Online and LetsDefend for SOC practice","Hacker101 (HackerOne) for bug bounty basics (free)"]],["Certifications",["CompTIA Security+","INE eJPT (Junior Penetration Tester)","ISC2 CC, if you skipped it in Phase 0","TryHackMe PT1 or SAL1 (optional, platform certs)"]]],
+2:[["Courses and learning resources",["AWS Skill Builder: Cloud Practitioner Essentials and the Security learning plan","Microsoft Learn: AZ-900, SC-900 and AZ-500 learning paths (free)","Docker’s official Get Started guide, then the Kubernetes documentation tutorials","Kubernetes Goat for hands-on cluster security practice","HashiCorp Terraform tutorials","GitHub Actions documentation and Semgrep Academy","OWASP DevSecOps Guideline, WebGoat and Juice Shop","flAWS.cloud, flAWS2 and Rapid7 CloudGoat for cloud misconfiguration practice","SigmaHQ documentation for detection rules, plus Splunk Fundamentals or Elastic training","Wazuh documentation and labs for your home SIEM","TryHackMe: SOC Level 2 and DevSecOps paths","Andrew Ng’s Machine Learning Specialization (Coursera) for the AI-in-security projects"]],["Certifications",["AWS Certified Cloud Practitioner","Microsoft AZ-900 and SC-900","HashiCorp Terraform Associate","GitHub Foundations (optional)","Splunk Core Certified User","Microsoft AZ-500 or AWS Security Specialty (start preparing)"]]],
+3:[["Courses: Application Security track",["PortSwigger Academy advanced topics, then Burp Suite Certified Practitioner prep","HTB Academy: Web Attacks and Senior Web Penetration Tester paths","OffSec WEB-300 (for OSWE)","OWASP ASVS and SAMM, plus Adam Shostack’s threat modeling material","Secure Code Warrior or similar secure coding practice"]],["Certifications: Application Security",["BSCP (PortSwigger)","eWPT (INE)","HTB CWEE","OSWE (OffSec), after graduation if needed"]],["Courses: Cloud Security track",["AWS Skill Builder Security learning plan and Microsoft Learn security paths","Pwned Labs for hands-on cloud attack and defense","Kubernetes security documentation and CNCF training","Cloud Security Alliance (CSA) study material"]],["Certifications: Cloud Security",["AWS Certified Security Specialty","Microsoft AZ-500","CKS (Certified Kubernetes Security Specialist, requires CKA)","CSA CCSK","Google Professional Cloud Security Engineer (optional)"]],["Courses: Detection and Response track",["TryHackMe SOC Level 1 and 2, and Security Blue Team’s BTL1 course","HTB Academy SOC Analyst path","LetsDefend and Blue Team Labs Online","Splunk Core Power User training and MITRE ATT&CK Defender training"]],["Certifications: Detection and Response",["Security Blue Team BTL1","CompTIA CySA+","HTB CDSA","Splunk Core Certified Power User","Microsoft SC-200","GIAC GCIH or GCFA (expensive, usually employer-paid)"]],["Courses: Offensive track",["TCM Security: Practical Network Penetration Tester course","HTB Academy Penetration Tester job-role path, and Pro Labs","Altered Security Active Directory courses and Zero-Point Security Red Team Ops","OffSec PEN-200 (for OSCP)"]],["Certifications: Offensive",["TCM PNPT","HTB CPTS","CRTP (Altered Security)","OSCP (OffSec), after graduation if needed","CompTIA PenTest+ (optional, helps HR filters)"]]],
+4:[["Courses and learning resources",["HackerRank or LeetCode easy and medium problems for coding screens","HTB Academy Bug Bounty Hunter path and Bugcrowd University, if going the bug bounty route","TryHackMe and HTB walkthroughs rehearsed out loud for technical interviews","IELTS or TOEFL preparation, if applying to jobs abroad (optional)"]],["Certifications",["Finish any cert you’ve started (BSCP, BTL1, AWS Security Specialty or PNPT)","HTB CBBH (optional)","OSCP, OSWE or GIAC after graduation, depending on your track","CISSP Associate path, only later in your career (needs 5 years of experience for the full cert)"]]]
+};
+PHASES.forEach(function(p){p.s=p.s.filter(function(s){return s[0]!=="Certs"}).concat(EXTRA[p.n]||[])});
+var KEY="csec-roadmap-v1",state={};
+try{state=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){state={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+var track=document.getElementById("track"),all=0;
+PHASES.forEach(function(p){
+  var li=document.createElement("li");li.className="phase";
+  var h='<div class="dot" aria-hidden="true">'+p.n+'</div><details'+(p.n===0?' open':'')+'><summary><h2>'+p.t+'</h2><span class="when">'+p.w+'</span><span class="goal">'+p.g+'</span><div class="mini"><i data-m="'+p.n+'"></i></div></summary><div class="body">';
+  p.s.forEach(function(sec,si){
+    h+='<h3>'+sec[0]+'</h3><ul class="todo">';
+    sec[1].forEach(function(item,ii){
+      var id=p.n+"-"+si+"-"+ii;all++;
+      h+='<li><label><input type="checkbox" data-id="'+id+'" data-p="'+p.n+'"'+(state[id]?' checked':'')+'><span>'+item+'</span></label></li>';
+    });
+    h+='</ul>';
+  });
+  h+='<p class="check"><b>Checkpoint:</b> '+p.c+'</p></div></details>';
+  li.innerHTML=h;track.appendChild(li);
+});
+function update(){
+  var boxes=document.querySelectorAll(".todo input"),done=0,per={},tot={};
+  boxes.forEach(function(b){var k=b.dataset.p;tot[k]=(tot[k]||0)+1;if(b.checked){done++;per[k]=(per[k]||0)+1}});
+  var pct=all?Math.round(done/all*100):0;
+  document.getElementById("total").style.width=pct+"%";
+  document.getElementById("pct").textContent=pct+"%";
+  document.querySelectorAll(".mini i").forEach(function(m){var k=m.dataset.m;m.style.width=((per[k]||0)/(tot[k]||1)*100)+"%"});
+}
+track.addEventListener("change",function(e){
+  var b=e.target;if(!b.dataset.id)return;
+  if(b.checked)state[b.dataset.id]=1;else delete state[b.dataset.id];
+  save();update();
+});
+var exp=document.getElementById("expand");
+exp.addEventListener("click",function(){
+  var ds=document.querySelectorAll("details"),open=exp.dataset.open!=="1";
+  ds.forEach(function(d){d.open=open});
+  exp.dataset.open=open?"1":"0";
+  exp.textContent=open?"Collapse all phases":"Expand all phases";
+});
+document.getElementById("reset").addEventListener("click",function(){
+  state={};save();
+  document.querySelectorAll(".todo input").forEach(function(b){b.checked=false});
+  update();
+});
+update();
+</script>
+</body>
+</html>
